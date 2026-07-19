@@ -1,0 +1,1 @@
+const String appTitle = "Order Management App";

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order History</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            margin: 40px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #1976d2;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            margin-top: 25px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background: #1976d2;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background: #f2f2f2;
+        }
+
+        .btn {
+            padding: 8px 15px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+            color: white;
+            font-weight: bold;
+        }
+
+        .cancel {
+            background: #d32f2f;
+        }
+
+        .reorder {
+            background: #388e3c;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Order History</h1>
+
+    <table>
+
+        <tr>
+            <th>Order ID</th>
+            <th>Order Date</th>
+            <th>Total Amount</th>
+            <th>Payment Method</th>
+            <th>Delivery Address</th>
+            <th>Order Status</th>
+            <th>Actions</th>
+        </tr>
+
+        <tr>
+            <td>AB123456</td>
+            <td>19-07-2026</td>
+            <td>₹2500</td>
+            <td>UPI</td>
+            <td>Chennai, Tamil Nadu</td>
+            <td>Delivered</td>
+            <td>
+                <button class="btn cancel">Cancel</button>
+                <button class="btn reorder">Reorder</button>
+            </td>
+        </tr>
+
+    </table>
+
+</body>
+
+</html>
